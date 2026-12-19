@@ -1,23 +1,23 @@
 {
-  "version": "0.1.16",
+  "version": "0.1.17",
   "cli": {
     "x86_64-linux": {
-      "asset": "t3-0.1.16-linux-x64.tar.gz",
-      "hash": "sha256-8bp+86ZAEmz9/9Mo4t28PWNKolEYmInxCyJCpIHUE8o="
+      "asset": "t3-0.1.17-linux-x64.tar.gz",
+      "hash": "sha256-v09ftCfMxE2YD2eIQlL+vI809ZAqwHc0wcrCsrM/My4="
     },
     "aarch64-linux": {
-      "asset": "t3-0.1.16-linux-arm64.tar.gz",
-      "hash": "sha256-RGY9WCyVB3Tvn7FQc0nZYQLdPnH1tyiojiCs9ntEfAQ="
+      "asset": "t3-0.1.17-linux-arm64.tar.gz",
+      "hash": "sha256-FuPyLcrQoyY9jIkIlhqwhafM38vGmr2UAPJip97w+TE="
     }
   },
   "desktop": {
     "x86_64-linux": {
       "asset": "T3-Code-x86_64.AppImage",
-      "hash": "sha256-oqwwCLMzUkfsCX0+CdCMr0POcYf9QPRvkw8NTkMTyN4="
+      "hash": "sha256-lbiapjqzGdylyBeXUNB9I7j7we4NUGkQHnpAmX6SacQ="
     },
     "aarch64-linux": {
       "asset": "T3-Code-arm64.AppImage",
-      "hash": "sha256-NZ+ZC/+MlWC6qtzIg8LFUk0sUBSzdnRARLTc4LPDx/k="
+      "hash": "sha256-H9r8Zk+NxHCJczw7RnXS/d0ZoLB0XXop/ajhxoHuoX0="
     }
   }
 }
